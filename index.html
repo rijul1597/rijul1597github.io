@@ -1,195 +1,488 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <title>Rijul Gupta</title>
-    <link rel="shortcut icon" href="img/r-icon.jpeg" />
-    <!-- Bootstrap Core CSS -->
-    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
-    <!-- Custom Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel='stylesheet' type='text/css'>
-    <link href="https://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic,900,900italic" rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css" type="text/css">
-    <!-- Plugin CSS -->
-    <link rel="stylesheet" href="css/animate.min.css" type="text/css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/creative.css" type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rijul Gupta — Data Analyst</title>
+  <meta name="description" content="Rijul Gupta is a data analyst who builds pipelines, models and automations — Python, SQL, AWS and UiPath. MS in Business Analytics, UIUC.">
+  <meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rijul Gupta — Data Analyst">
+  <meta property="og:description" content="Pipelines, models and automations that turn raw data into decisions.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>(function(){var d=document.documentElement;d.classList.add("js");try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")d.setAttribute("data-theme",t)}catch(e){}})();</script>
+  <script src="assets/js/main.js" defer></script>
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
-<body id="page-top">
-    <nav id="mainNav" class="navbar navbar-default navbar-fixed-top">
-        <div class="container-fluid">
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand page-scroll" href="#page-top">Rijul Gupta</a>
-            </div>
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li>
-                        <a class="page-scroll" href="about.html">About</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#projects">Projects</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="Resume/Rijul Gupta_DA.pdf" target="_blank">Resume</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Rijul Gupta, back to top">
+        <span class="brand-mark" aria-hidden="true">RG</span>
+        <span>Rijul Gupta</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-resume"><a href="Resume/Rijul%20Gupta_DA.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="Resume/Rijul%20Gupta_DA.pdf" target="_blank" rel="noopener">Resume</a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle colour theme">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-    <header>
-        <div class="header-content">
-            <div class="header-content-inner">
-                <h1>Hello! I'm Rijul</h1>
-                <hr>
-                <p>Analyzing and visualizing data to make better and informed business decisions</p>
-                <a href="about.html" class="btn btn-primary btn-xl page-scroll">About me</a>
-            </div>
-        </div>
-    </header>
-
-    <!-- Interests Section -->
-    <section class="bg-primary" id="interests" style="padding: 100px 0; color: white;">
-        <div class="container">
-            <h2 class="text-center text-uppercase">My Interests</h2>
-            <hr class="light">
-            <div class="row text-center">
-                <div class="col-md-3">
-                    <div class="bg-gray-800 rounded-lg overflow-hidden p-4 text-center">
-                        <img src="img/data-analytics.jpeg" alt="Data Analytics" class="img-responsive center-block" style="height: 160px;">
-                        <h3 class="text-xl font-semibold mt-4">Data Analytics</h3>
-                        <p class="text-gray-300 text-sm">Transforming data into actionable insights through analysis.</p>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="bg-gray-800 rounded-lg overflow-hidden p-4 text-center">
-                        <img src="img/ML.jpeg" alt="Machine Learning" class="img-responsive center-block" style="height: 160px;">
-                        <h3 class="text-xl font-semibold mt-4">Machine Learning</h3>
-                        <p class="text-gray-300 text-sm">Building models that learn and make predictions from data.</p>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="bg-gray-800 rounded-lg overflow-hidden p-4 text-center">
-                        <img src="img/DV.jpeg" alt="Data Visualization" class="img-responsive center-block" style="height: 160px;">
-                        <h3 class="text-xl font-semibold mt-4">Data Visualization</h3>
-                        <p class="text-gray-300 text-sm">Creating visual representations to communicate data insights.</p>
-                    </div>
-                </div>
-                <div class="col-md-3">
-                    <div class="bg-gray-800 rounded-lg overflow-hidden p-4 text-center">
-                        <img src="img/RPA.jpeg" alt="Intelligent Automation" class="img-responsive center-block" style="height: 160px;">
-                        <h3 class="text-xl font-semibold mt-4">Intelligent Automation</h3>
-                        <p class="text-gray-300 text-sm">Automating repetitive tasks to improve efficiency and accuracy.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="no-padding" id="projects" style="background-color: #000; color: #fff; padding-top: 50px; padding-bottom: 50px;">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading" style="color: #fff;">Projects</h2>
-                    <hr style="width: 50px; height: 3px; background-color: #f05f40; margin: 0 auto 30px auto;">
-                </div>
-            </div>
-            <div class="row">
-                <!-- Project Card 1 -->
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <a href="project1.html" target="_blank" style="text-decoration: none; color: inherit;">
-                        <div class="card" style="border: none; background-color: #222; color: #fff;">
-                            <img src="img/Homecredit.jpeg" class="card-img-top img-responsive" alt="Project 1" style="height: 200px; width: 100%; object-fit: cover;">
-                            <div class="card-body text-center">
-                                <h4 class="card-title">Home Credit Default Risk Prediction</h4>
-                                <hr style="width: 40px; height: 2px; background-color: #f05f40; margin: 10px auto;">
-                                <p class="card-text text-muted" style="color: #ccc;"> Aims to predict loan default risk, helping lenders make informed decisions</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-    
-                <!-- Project Card 2 -->
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <a href="project2.html" target="_blank" style="text-decoration: none; color: inherit;">
-                        <div class="card" style="border: none; background-color: #222; color: #fff;">
-                            <img src="img/stock.jpeg" class="card-img-top img-responsive" alt="Project 2" style="height: 200px; width: 100%; object-fit: cover;">
-                            <div class="card-body text-center">
-                                <h4 class="card-title">Predicting Stock Prices Using AWS</h4>
-                                <hr style="width: 40px; height: 2px; background-color: #f05f40; margin: 10px auto;">
-                                <p class="card-text text-muted" style="color: #ccc;"> Use AWS to build a scalable infrastructure for predicting stock prices</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-    
-                <!-- Project Card 3 -->
-                <div class="col-lg-4 col-md-6 mb-4">
-                    <a href="project3.html" target="_blank" style="text-decoration: none; color: inherit;">
-                        <div class="card" style="border: none; background-color: #222; color: #fff;">
-                            <img src="img/proj3.png" class="card-img-top img-responsive" alt="Project 3" style="height: 200px; width: 100%; object-fit: cover;">
-                            <div class="card-body text-center">
-                                <h4 class="card-title">What Makes a song Hit?</h4>
-                                <hr style="width: 40px; height: 2px; background-color: #f05f40; margin: 10px auto;">
-                                <p class="card-text text-muted" style="color: #ccc;"> Aim to predict engagement metrics based on musical characteristics</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    
-    <!-- Contact Section and Footer -->
-<section id="contact" style="margin: 0; padding: 0;">
-    <footer style="background-color: #222; color: #fff; padding: 20px 0;">
-      <div class="container text-center">
-        <div class="row">
-          <div class="col-md-12">
-            <a href="https://github.com/rijul1597" target="_blank">
-              <img src="img/Github.png" alt="GitHub" style="width: 40px; height: 40px; margin: 0 15px;">
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <canvas class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <span class="eyebrow reveal"><span class="pulse" aria-hidden="true"></span>Data analyst · Python · SQL · AWS</span>
+        <h1 class="reveal" style="--d:.08s" aria-label="Turning raw data into decisions, forecasts, pipelines and automation.">
+          <span class="line">Turning raw data</span>
+          <span class="line">into <span class="rotator" data-words="decisions.|forecasts.|pipelines.|automation."><span class="word">decisions.</span><span class="caret" aria-hidden="true"></span></span></span>
+        </h1>
+        <p class="lede reveal" style="--d:.16s">I'm Rijul — I build the pipelines, models and automations behind better business calls. Two years shipping RPA at Guardian Life, an MS in Business Analytics from UIUC, and a soft spot for market and football data.</p>
+        <div class="hero-ctas reveal" style="--d:.24s">
+          <a class="btn btn-primary" href="#projects">See my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="Resume/Rijul%20Gupta_DA.pdf" target="_blank" rel="noopener">Resume
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 10l6 6 6-6M5 20h14"/></svg>
+          </a>
+          <div class="socials">
+            <a href="https://github.com/rijul1597" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
             </a>
-            <a href="https://www.linkedin.com/in/rijul-gupta/" target="_blank">
-              <img src="img/linkedinicon.webp" alt="LinkedIn" style="width: 40px; height: 40px; margin: 0 15px;">
+            <a href="https://www.linkedin.com/in/rijul-gupta/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
             </a>
-            <a href="mailto:Rijulgupta1597@gmail.com" target="_blank">
-              <img src="img/gmail.png" alt="Gmail" style="width: 40px; height: 40px; margin: 0 15px;">
+            <a href="mailto:rijulgupta1597@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
             </a>
           </div>
         </div>
-        <div class="row">
-          <div class="col-md-12">
-            <p style="margin-top: 10px; font-size: 14px; color: #888;">&copy; 2024 Rijul Gupta. All rights reserved.</p>
+
+        <div class="stats reveal" style="--d:.32s">
+          <div class="stat"><div class="stat-num"><em>$</em><span data-count="5">5</span><em>M</em></div><div class="stat-label">annual savings from RPA bots at Guardian Life</div></div>
+          <div class="stat"><div class="stat-num"><span data-count="60">60</span><em>%</em></div><div class="stat-label">less manual effort via Python scrapers at DPI</div></div>
+          <div class="stat"><div class="stat-num"><span data-count="90">90</span><em>%</em></div><div class="stat-label">accuracy on LLM researcher–grant matching</div></div>
+          <div class="stat"><div class="stat-num"><span data-count="5">5</span></div><div class="stat-label">automation projects delivered ahead of schedule</div></div>
+        </div>
+      </div>
+      <span class="scroll-cue" aria-hidden="true"></span>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="portrait-wrap reveal">
+          <div class="portrait">
+            <img src="assets/img/rijul.webp" width="900" height="1097" alt="Portrait of Rijul Gupta" loading="lazy">
+            <div class="portrait-tag"><div><b>Rijul Gupta</b>Data Analyst</div><span>Python · SQL · AWS</span></div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <div class="kicker reveal">About me</div>
+          <p class="big reveal">I like making data <mark>simple</mark> — clean enough to trust, clear enough to act on, and automated so nobody has to do it by hand twice.</p>
+          <p class="reveal">I spent two years at <strong>Guardian Life Insurance</strong>, a Fortune 250 company, building UiPath bots that took the grunt work out of insurance-claim processing. That taught me how much value hides in a well-automated workflow.</p>
+          <p class="reveal">I then did an MS in Business Analytics at <strong>UIUC</strong>, working on live client projects — including one for Exelon (ComEd) — and as a data analyst at the <strong>Discovery Partners Institute</strong>, where I built the data backbone for an AI tool that matches researchers with grants.</p>
+          <p class="reveal">I work mostly in Python, SQL and R, and I'm always tinkering with side projects. Outside work you'll find me digging into stock data or tuning a fantasy-football model.</p>
+          <div class="interests">
+            <div class="interest reveal">
+              <span class="interest-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
+              <div><h3>Data analytics</h3><p>Turning data into insights people can act on.</p></div>
+            </div>
+            <div class="interest reveal" style="--d:.06s">
+              <span class="interest-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 7.5l3 8M16 7.5l-3 8M8.5 6h7"/></svg></span>
+              <div><h3>Machine learning</h3><p>Models that learn from data and predict what's next.</p></div>
+            </div>
+            <div class="interest reveal" style="--d:.12s">
+              <span class="interest-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span>
+              <div><h3>Data visualization</h3><p>Charts and dashboards that tell the story at a glance.</p></div>
+            </div>
+            <div class="interest reveal" style="--d:.18s">
+              <span class="interest-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5"/></svg></span>
+              <div><h3>Intelligent automation</h3><p>Bots and pipelines that remove repetitive work.</p></div>
+            </div>
           </div>
         </div>
       </div>
-    </footer>
-  </section>
-    
-    <!-- jQuery -->
-    <script src="js/jquery.js"></script>
-    <!-- Bootstrap Core JavaScript -->
-    <script src="js/bootstrap.min.js"></script>
-    <!-- Plugin JavaScript -->
-    <script src="js/jquery.easing.min.js"></script>
-    <script src="js/jquery.fittext.js"></script>
-    <script src="js/wow.min.js"></script>
-    <!-- Custom Theme JavaScript -->
-    <script src="js/creative.js"></script>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section section-alt" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker reveal">Experience</div>
+            <h2 class="section-title reveal">Where I've done the work</h2>
+          </div>
+          <div class="tabs reveal" role="tablist" aria-label="Experience type">
+            <span class="tab-indicator" aria-hidden="true"></span>
+            <button class="tab" role="tab" id="tab-work" aria-controls="panel-work" aria-selected="true" type="button">Work</button>
+            <button class="tab" role="tab" id="tab-edu" aria-controls="panel-edu" aria-selected="false" tabindex="-1" type="button">Education</button>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work">
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <div class="tl-logo dark"><img src="assets/img/dpi.webp" width="240" height="240" alt="Discovery Partners Institute logo" loading="lazy"></div>
+              <article class="tl-card">
+                <div class="tl-top"><h3>Data Analyst</h3><span class="tl-when">Jan 2024 – May 2024</span></div>
+                <div class="tl-org">Discovery Partners Institute · Chicago, IL</div>
+                <ul>
+                  <li>Built the data foundation for an <strong>AI tool that matches researchers with grants</strong>, so the client could find the right experts faster.</li>
+                  <li>Wrote Python web scrapers that cut manual effort by <strong>60%</strong> and grew the researcher database <strong>3×</strong>.</li>
+                  <li>Cleaned and structured profiles into JSON with Pandas to feed a vector store for semantic search, cutting operating costs by <strong>30%</strong>.</li>
+                  <li>Tested LLM outputs against expected results, reaching <strong>90%</strong> accuracy on researcher recommendations.</li>
+                </ul>
+                <div class="tl-tags"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Web scraping</span><span class="chip">Vector search</span><span class="chip">LLM evaluation</span></div>
+              </article>
+            </li>
+            <li class="tl-item reveal">
+              <div class="tl-logo contain"><img src="assets/img/guardian.webp" width="318" height="159" alt="Guardian Life logo" loading="lazy"></div>
+              <article class="tl-card">
+                <div class="tl-top"><h3>Automation Developer / Analyst</h3><span class="tl-when">Jun 2020 – Aug 2022</span></div>
+                <div class="tl-org">Guardian Life Insurance · Gurugram, India</div>
+                <ul>
+                  <li>Deployed UiPath bots across insurance-claim workflows, lowering FTE costs by <strong>20–25%</strong> and saving about <strong>$5M a year</strong>.</li>
+                  <li>Delivered <strong>5 RPA projects ahead of schedule</strong> by reusing components and lining up test data early.</li>
+                  <li>Ran discovery sessions with product owners and found <strong>10 new automation opportunities</strong>.</li>
+                </ul>
+                <div class="tl-tags"><span class="chip">UiPath</span><span class="chip">Excel</span><span class="chip">JIRA</span><span class="chip">Process analysis</span></div>
+              </article>
+            </li>
+          </ol>
+        </div>
+
+        <div class="tab-panel" id="panel-edu" role="tabpanel" aria-labelledby="tab-edu" hidden>
+          <ol class="timeline">
+            <li class="tl-item">
+              <div class="tl-logo"><img src="assets/img/uiuc.webp" width="600" height="338" alt="University of Illinois campus" loading="lazy"></div>
+              <article class="tl-card">
+                <div class="tl-top"><h3>MS in Business Analytics</h3><span class="tl-when">2023 – May 2024</span></div>
+                <div class="tl-org">University of Illinois Urbana-Champaign</div>
+                <ul>
+                  <li>Concentration in Information Technology and Control.</li>
+                  <li>Built data-driven solutions on live client projects, including work for Exelon (ComEd).</li>
+                  <li>Predictive modelling in Python, R and SQL; cloud pipelines on AWS.</li>
+                </ul>
+              </article>
+            </li>
+            <li class="tl-item">
+              <div class="tl-logo"><img src="assets/img/mriu.webp" width="600" height="300" alt="Manav Rachna campus" loading="lazy"></div>
+              <article class="tl-card">
+                <div class="tl-top"><h3>B.Tech in Computer Science</h3><span class="tl-when">2016 – May 2020</span></div>
+                <div class="tl-org">Manav Rachna International Institute of Research &amp; Studies</div>
+                <ul>
+                  <li>Specialization in Business Analytics and Optimization.</li>
+                  <li>Volunteer research associate on IoT, web development and sentiment-analysis projects.</li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker reveal">Selected projects</div>
+            <h2 class="section-title reveal">Things I've built with data</h2>
+          </div>
+          <div class="filters reveal" role="group" aria-label="Filter projects">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">All<span class="count"></span></button>
+            <button class="filter" type="button" data-filter="ml" aria-pressed="false">Machine learning<span class="count"></span></button>
+            <button class="filter" type="button" data-filter="pipeline" aria-pressed="false">Data pipelines<span class="count"></span></button>
+            <button class="filter" type="button" data-filter="analytics" aria-pressed="false">Analytics &amp; SQL<span class="count"></span></button>
+          </div>
+        </div>
+
+        <div class="projects">
+          <!-- FPL model (feature) -->
+          <div class="project feature reveal" data-tags="ml pipeline">
+            <article class="card">
+              <div class="card-art art-line" aria-hidden="true">
+                <svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice">
+                  <rect class="f-bg" width="480" height="300"/>
+                  <g class="s-line" stroke-width="1" stroke-dasharray="2 5">
+                    <path d="M40 70H450M40 130H450M40 190H450M40 250H450"/>
+                  </g>
+                  <path class="f-tealsoft" d="M40 210 L92 180 L144 196 L196 140 L248 152 L300 108 L352 122 L404 86 L450 96 V250 H40Z"/>
+                  <path class="draw s-teal" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M40 210 L92 180 L144 196 L196 140 L248 152 L300 108 L352 122 L404 86 L450 96"/>
+                  <path class="draw s-acc" fill="none" stroke-width="2.5" stroke-dasharray="6 6" stroke-linecap="round" d="M40 220 L92 170 L144 205 L196 150 L248 140 L300 120 L352 110 L404 98 L450 90"/>
+                  <g class="f-teal"><circle cx="92" cy="180" r="4"/><circle cx="196" cy="140" r="4"/><circle cx="300" cy="108" r="4"/><circle cx="404" cy="86" r="4"/></g>
+                  <g class="svg-label"><text x="40" y="276">GW1</text><text x="140" y="276">GW3</text><text x="244" y="276">GW5</text><text x="348" y="276">GW7</text></g>
+                  <rect class="f-surf s-line" x="300" y="26" width="150" height="44" rx="8" stroke-width="1"/>
+                  <circle class="f-teal" cx="316" cy="40" r="4"/><text class="svg-label-b" x="326" y="44">projected</text>
+                  <circle class="f-acc" cx="316" cy="57" r="4"/><text class="svg-label" x="326" y="61">actual pts</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <div class="card-meta"><span>2026 · Side project</span><span class="badge">● Live, updates hourly</span></div>
+                <h3>FPL Planner model</h3>
+                <p>The modelling pipeline behind a Fantasy Premier League planner. A scheduled GitHub Action projects every player's points eight gameweeks ahead, freezes forecasts before each deadline, grades them against FPL's own numbers, and plans transfers with a mixed-integer solver.</p>
+                <div class="card-tags"><span class="chip">Python</span><span class="chip">Poisson models</span><span class="chip">GitHub Actions</span><span class="chip">MIP solver</span><span class="chip">Backtesting</span></div>
+                <div class="card-foot">
+                  <a class="link-arrow" href="https://github.com/rijul1597/fpl-model" target="_blank" rel="noopener">Code on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+                  <a class="link-arrow" href="https://fpl-gameweek-planner.lovable.app" target="_blank" rel="noopener">Open the app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Home Credit -->
+          <div class="project reveal" data-tags="ml analytics">
+            <article class="card">
+              <a class="card-cover" href="project1.html" aria-label="Read the Home Credit Default Risk case study"></a>
+              <div class="card-art art-bars" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <rect class="f-bg" width="400" height="225"/>
+                  <path class="s-line" stroke-width="1" d="M40 190H360"/>
+                  <rect class="bar f-teal" x="70" y="52" width="70" height="138" rx="6"/>
+                  <rect class="bar f-acc" x="170" y="172" width="70" height="18" rx="4"/>
+                  <text class="svg-label" x="82" y="208">repaid</text>
+                  <text class="svg-label" x="178" y="208">default</text>
+                  <text class="svg-label-b" x="86" y="40">91.9%</text>
+                  <text class="svg-label-b" x="186" y="164">8.1%</text>
+                  <g transform="translate(270 50)">
+                    <rect class="f-surf s-line" width="100" height="100" rx="8" stroke-width="1"/>
+                    <path class="s-line" stroke-width="1" stroke-dasharray="3 3" d="M10 90L90 10"/>
+                    <path class="s-acc" fill="none" stroke-width="2.5" stroke-linecap="round" d="M10 90 C 14 40, 40 20, 90 10"/>
+                    <text class="svg-label" x="10" y="-8">ROC</text>
+                  </g>
+                </svg>
+              </div>
+              <div class="card-body">
+                <div class="card-meta"><span>Classification</span><span>Case study</span></div>
+                <h3>Home Credit default risk</h3>
+                <p>Predicting which applicants will default on a loan, with heavy class imbalance, multi-table feature engineering and tuned gradient boosting.</p>
+                <div class="card-tags"><span class="chip">Scikit-Learn</span><span class="chip">Feature engineering</span><span class="chip">GBM</span></div>
+                <div class="card-foot"><span class="link-arrow">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- AWS stock -->
+          <div class="project reveal" data-tags="ml pipeline" style="--d:.08s">
+            <article class="card">
+              <a class="card-cover" href="project2.html" aria-label="Read the AWS stock price prediction case study"></a>
+              <div class="card-art art-flow" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <rect class="f-bg" width="400" height="225"/>
+                  <path id="flowpath" class="s-line" fill="none" stroke-width="2" stroke-dasharray="4 5" d="M50 112 H350"/>
+                  <circle class="f-acc" r="5"><animateMotion dur="3.2s" repeatCount="indefinite" path="M50 112 H350"/></circle>
+                  <circle class="f-teal" r="4"><animateMotion dur="3.2s" begin="1.06s" repeatCount="indefinite" path="M50 112 H350"/></circle>
+                  <circle class="f-gold" r="4"><animateMotion dur="3.2s" begin="2.12s" repeatCount="indefinite" path="M50 112 H350"/></circle>
+                  <g>
+                    <rect class="f-surf s-line" x="22" y="84" width="58" height="56" rx="12" stroke-width="1.2"/>
+                    <rect class="f-surf s-line" x="117" y="84" width="58" height="56" rx="12" stroke-width="1.2"/>
+                    <rect class="f-surf s-line" x="212" y="84" width="58" height="56" rx="12" stroke-width="1.2"/>
+                    <rect class="f-surf s-acc" x="307" y="84" width="72" height="56" rx="12" stroke-width="1.6"/>
+                    <text class="svg-label-b" x="32" y="117">λ API</text>
+                    <text class="svg-label-b" x="134" y="117">S3</text>
+                    <text class="svg-label-b" x="223" y="117">Glue</text>
+                    <text class="svg-label-b" x="315" y="117">SageMkr</text>
+                  </g>
+                  <g class="svg-label"><text x="22" y="164">ingest</text><text x="117" y="164">store</text><text x="212" y="164">clean</text><text x="307" y="164">predict</text></g>
+                  <text class="svg-label" x="22" y="56">EventBridge · daily after market close</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <div class="card-meta"><span>Feb – May 2024</span><span>Case study</span></div>
+                <h3>Stock price prediction on AWS</h3>
+                <p>A serverless pipeline that pulls daily prices, cleans them with Glue and trains Lasso models on SageMaker for the Magnificent 7 — automatically, after every market close.</p>
+                <div class="card-tags"><span class="chip">Lambda</span><span class="chip">Glue</span><span class="chip">SageMaker</span><span class="chip">EventBridge</span></div>
+                <div class="card-foot"><span class="link-arrow">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Song hit -->
+          <div class="project reveal" data-tags="ml analytics">
+            <article class="card">
+              <a class="card-cover" href="project3.html" aria-label="Read the What makes a song a hit case study"></a>
+              <div class="card-art art-dots" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <rect class="f-bg" width="400" height="225"/>
+                  <path class="s-line" stroke-width="1" d="M40 190H370M40 190V30"/>
+                  <g class="f-vio" fill-opacity="0.55">
+                    <circle cx="62" cy="172" r="4"/><circle cx="80" cy="160" r="4"/><circle cx="96" cy="168" r="4"/><circle cx="110" cy="150" r="4"/><circle cx="128" cy="156" r="4"/><circle cx="140" cy="138" r="4"/><circle cx="156" cy="142" r="4"/><circle cx="170" cy="124" r="4"/><circle cx="186" cy="130" r="4"/><circle cx="198" cy="112" r="4"/><circle cx="214" cy="118" r="4"/><circle cx="228" cy="100" r="4"/><circle cx="246" cy="104" r="4"/><circle cx="260" cy="86" r="4"/><circle cx="276" cy="92" r="4"/><circle cx="290" cy="74" r="4"/><circle cx="306" cy="80" r="4"/><circle cx="320" cy="62" r="4"/><circle cx="338" cy="66" r="4"/><circle cx="352" cy="50" r="4"/>
+                    <circle cx="120" cy="176" r="4"/><circle cx="180" cy="150" r="4"/><circle cx="240" cy="130" r="4"/><circle cx="300" cy="100" r="4"/><circle cx="150" cy="110" r="4"/><circle cx="250" cy="70" r="4"/>
+                  </g>
+                  <g class="f-acc"><circle cx="228" cy="100" r="5"/><circle cx="320" cy="62" r="5"/><circle cx="140" cy="138" r="5"/></g>
+                  <path class="s-acc" stroke-width="2.5" stroke-linecap="round" d="M50 178 L362 46"/>
+                  <text class="svg-label" x="300" y="206">energy →</text>
+                  <text class="svg-label" x="46" y="24">loudness</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <div class="card-meta"><span>Regression</span><span>Case study</span></div>
+                <h3>What makes a song a hit?</h3>
+                <p>Predicting YouTube views and likes from Spotify audio features — 26 variables, from energy and loudness to valence and duration.</p>
+                <div class="card-tags"><span class="chip">Random Forest</span><span class="chip">Gradient Boosting</span><span class="chip">Tableau</span></div>
+                <div class="card-foot"><span class="link-arrow">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Yelp -->
+          <div class="project reveal" data-tags="analytics pipeline" style="--d:.08s">
+            <article class="card">
+              <div class="card-art" aria-hidden="true">
+                <svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice">
+                  <rect class="f-bg" width="400" height="225"/>
+                  <g class="s-line" stroke-width="1" fill="none">
+                    <path d="M0 60 Q 120 40 200 80 T 400 70"/><path d="M0 150 Q 140 120 220 160 T 400 140"/><path d="M110 0 Q 130 120 90 225"/><path d="M280 0 Q 250 110 300 225"/>
+                  </g>
+                  <g class="f-acc">
+                    <path d="M150 70a12 12 0 0 1 12 12c0 9-12 22-12 22s-12-13-12-22a12 12 0 0 1 12-12z"/>
+                    <path d="M235 120a10 10 0 0 1 10 10c0 7-10 18-10 18s-10-11-10-18a10 10 0 0 1 10-10z" fill-opacity="0.7"/>
+                  </g>
+                  <g class="f-teal" fill-opacity="0.75">
+                    <path d="M320 60a9 9 0 0 1 9 9c0 6-9 16-9 16s-9-10-9-16a9 9 0 0 1 9-9z"/>
+                    <path d="M70 120a9 9 0 0 1 9 9c0 6-9 16-9 16s-9-10-9-16a9 9 0 0 1 9-9z"/>
+                  </g>
+                  <rect class="f-surf s-line" x="20" y="168" width="210" height="40" rx="8" stroke-width="1"/>
+                  <text class="svg-label-b" x="34" y="193">SELECT city, AVG(stars) …</text>
+                  <text class="svg-label" x="268" y="200">200,000+ rows</text>
+                </svg>
+              </div>
+              <div class="card-body">
+                <div class="card-meta"><span>Aug – Dec 2023</span><span>Academic</span></div>
+                <h3>Restaurant location strategy with Yelp data</h3>
+                <p>Migrated 200,000+ Yelp restaurant records into MySQL with chunked Pandas loads (35% faster), then used SQL market-trend analysis to guide where a new restaurant should open.</p>
+                <div class="card-tags"><span class="chip">MySQL</span><span class="chip">Pandas</span><span class="chip">Market analysis</span></div>
+                <div class="card-foot"><a class="link-arrow" href="https://github.com/rijul1597/PortfolioProjects" target="_blank" rel="noopener">More on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section-alt" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker reveal">Toolkit</div>
+            <h2 class="section-title reveal">Skills &amp; tools</h2>
+          </div>
+          <p class="section-sub reveal">From scraping and cleaning to modelling, dashboards and the automation that keeps it all running.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3><span class="dot"></span>Languages &amp; libraries</h3>
+            <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">R</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-Learn</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span></div>
+          </div>
+          <div class="skill-group reveal" style="--d:.06s">
+            <h3><span class="dot"></span>Cloud &amp; data engineering</h3>
+            <div class="chips"><span class="chip">AWS Lambda</span><span class="chip">S3</span><span class="chip">Glue</span><span class="chip">SageMaker</span><span class="chip">Redshift</span><span class="chip">EventBridge</span><span class="chip">CloudWatch</span><span class="chip">ETL</span><span class="chip">MySQL</span><span class="chip">API integration</span></div>
+          </div>
+          <div class="skill-group reveal" style="--d:.12s">
+            <h3><span class="dot"></span>BI &amp; visualization</h3>
+            <div class="chips"><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Excel</span><span class="chip">Data storytelling</span></div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="dot"></span>Automation</h3>
+            <div class="chips"><span class="chip">UiPath</span><span class="chip">Web scraping</span><span class="chip">GitHub Actions</span><span class="chip">JIRA</span></div>
+          </div>
+          <div class="skill-group span-2 reveal" style="--d:.06s">
+            <h3><span class="dot"></span>Business</h3>
+            <div class="chips"><span class="chip">Requirement gathering</span><span class="chip">Project scoping</span><span class="chip">Stakeholder management</span><span class="chip">Market intelligence</span><span class="chip">Reporting</span><span class="chip">Strategic planning</span><span class="chip">Agile &amp; Scrum</span><span class="chip">Quality assurance</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Python</span><span>SQL</span><span>AWS</span><span>Tableau</span><span>Scikit-Learn</span><span>UiPath</span><span>Power BI</span><span>Pandas</span><span>R</span>
+          <span>Python</span><span>SQL</span><span>AWS</span><span>Tableau</span><span>Scikit-Learn</span><span>UiPath</span><span>Power BI</span><span>Pandas</span><span>R</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS ================= -->
+    <section class="section" id="certifications">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker reveal">Certifications</div>
+            <h2 class="section-title reveal">Always learning</h2>
+          </div>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-ghost btn-sm" href="https://public.tableau.com/app/profile/rijul.gupta7687/vizzes" target="_blank" rel="noopener">Tableau Public portfolio</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/rijul1597/PortfolioProjects" target="_blank" rel="noopener">GitHub projects</a>
+          </div>
+        </div>
+        <ul class="certs">
+          <li class="reveal"><div>Microsoft Certified: Azure AI Fundamentals<span>Microsoft</span></div></li>
+          <li class="reveal"><div>Google Data Analytics<span>Google</span></div></li>
+          <li class="reveal"><div>Google UX Design Certificate<span>Google</span></div></li>
+          <li class="reveal"><div>Excel Skills for Data Analytics and Visualization<span>Specialization</span></div></li>
+          <li class="reveal"><div>MTA: Introduction to Programming Using Python<span>Microsoft · 2019</span></div></li>
+          <li class="reveal"><div>Inferential and Predictive Statistics for Business<span>Course</span></div></li>
+          <li class="reveal"><div>Exploring and Producing Data for Business Decision Making<span>Course</span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-alt contact" id="contact">
+      <div class="wrap">
+        <div class="kicker reveal">Contact</div>
+        <h2 class="reveal">Let's talk <span class="accent">data.</span></h2>
+        <p class="reveal">Hiring for an analytics or automation role, or have a dataset that needs untangling? My inbox is open.</p>
+        <div class="reveal">
+          <div class="email-pill">
+            <a href="mailto:rijulgupta1597@gmail.com">rijulgupta1597@gmail.com</a>
+            <button type="button" data-copy="rijulgupta1597@gmail.com" aria-label="Copy email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <span class="label">Copy</span>
+            </button>
+          </div>
+        </div>
+        <div class="contact-links reveal">
+          <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/rijul-gupta/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/rijul1597" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost btn-sm" href="https://public.tableau.com/app/profile/rijul.gupta7687/vizzes" target="_blank" rel="noopener">Tableau</a>
+          <a class="btn btn-ghost btn-sm" href="Resume/Rijul%20Gupta_DA.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Rijul Gupta</span>
+      <a class="to-top" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
