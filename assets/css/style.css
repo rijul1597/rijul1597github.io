@@ -612,3 +612,27 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .card-body { pointer-events: none; }
 .card-body a, .card-body button { pointer-events: auto; }
 .card:has(.card-cover) { cursor: pointer; }
+
+/* Result tables and charts in case studies */
+.table-wrap { overflow-x: auto; margin: 0 0 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.table-wrap th, .table-wrap td { padding: 12px 16px; text-align: right; white-space: nowrap; }
+.table-wrap th:first-child { text-align: left; }
+.table-wrap thead th { font-size: 13px; font-weight: 500; color: var(--muted); }
+.table-wrap tbody tr { border-top: 1px solid var(--line); }
+.table-wrap tbody th { font-weight: 600; }
+.prose .note { font-size: 14px; color: var(--muted); }
+.chart-fig { margin: 0 0 16px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg-2); }
+.chart-fig svg { width: 100%; }
+@media (max-width: 600px) {
+  .table-wrap table { font-size: 13.5px; }
+  .table-wrap th, .table-wrap td { padding: 10px 7px; }
+  .table-wrap th { white-space: normal; }
+  .table-wrap thead th { font-size: 12px; }
+}
+
+/* Skills: where each group is used */
+.skill-group { display: flex; flex-direction: column; }
+.seen-in { margin: auto 0 0; padding-top: 20px; font-size: 14px; color: var(--muted); }
+.seen-in a { color: var(--ink); font-weight: 500; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+.seen-in a:hover { color: var(--accent); text-decoration-color: currentColor; }
