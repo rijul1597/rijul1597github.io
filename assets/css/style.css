@@ -200,14 +200,14 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
     linear-gradient(180deg, var(--bg) 0, transparent 140px, transparent 70%, var(--bg) 100%);
 }
 .eyebrow {
-  display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 13px;
-  letter-spacing: 0.02em; color: var(--muted); padding: 6px 14px 6px 10px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-mono); font-size: 13px;
+  letter-spacing: 0.02em; color: var(--muted); padding: 6px 14px 6px 14px; border-radius: 999px;
   border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 80%, transparent);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
 }
 .pulse { position: relative; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); }
 .pulse::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--teal); opacity: 0; animation: ping 2.4s var(--ease) infinite; }
-@keyframes ping { 0% { transform: scale(0.5); opacity: 0.8; } 100% { transform: scale(1.8); opacity: 0; } }
+@keyframes ping { 0% { transform: scale(0.5); opacity: 0.8; } 100% { transform: scale(1.25); opacity: 0; } }
 .hero h1 {
   margin: 22px 0 22px; font-size: clamp(44px, 8.2vw, 104px); line-height: 0.98; letter-spacing: -0.045em; font-weight: 700;
   max-width: 14ch;
