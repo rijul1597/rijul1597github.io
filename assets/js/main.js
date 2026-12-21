@@ -158,6 +158,9 @@
         else panel.hidden = true;
       }
     });
+    var kicker = $("#exp-kicker"), title = $("#exp-title");
+    if (kicker) kicker.textContent = tab.getAttribute("data-kicker");
+    if (title) title.textContent = tab.getAttribute("data-title");
     placeIndicator(tab);
     if (focus) tab.focus();
   }

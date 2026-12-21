@@ -266,16 +266,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .about-copy .big { font-family: var(--font-display); font-size: clamp(24px, 2.6vw, 32px); line-height: 1.25; letter-spacing: -0.02em; font-weight: 500; color: var(--ink); margin-bottom: 28px; }
 .about-copy .big mark { background: none; color: var(--accent); }
 .about-copy p { color: var(--ink-2); }
-.interests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 36px; }
-.interest {
-  display: flex; gap: 14px; align-items: flex-start; padding: 18px; border-radius: var(--radius-sm);
-  border: 1px solid var(--line); background: var(--surface); transition: border-color 0.25s, transform 0.25s var(--ease);
-}
-.interest:hover { border-color: var(--accent); transform: translateY(-3px); }
-.interest-ico { flex: none; width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
-.interest-ico svg { width: 20px; height: 20px; }
-.interest h3 { font-size: 16px; font-family: var(--font-body); letter-spacing: 0; font-weight: 600; margin-bottom: 4px; }
-.interest p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+.about-copy a, .tl-card li a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Experience ---------- */
 .tabs { display: inline-flex; padding: 4px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); position: relative; }
@@ -400,6 +391,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .certs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 40px; list-style: none; margin: 0; padding: 0; counter-reset: cert; }
 .certs li { counter-increment: cert; display: flex; gap: 18px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--line); font-weight: 500; }
 .certs li::before { content: counter(cert, decimal-leading-zero); font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+.certs li a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.certs li a:hover { color: var(--accent); text-decoration-color: currentColor; }
 .certs li span { display: block; font-size: 14px; color: var(--muted); font-weight: 400; }
 
 /* ---------- Contact ---------- */
@@ -565,7 +558,6 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
-  .interests { grid-template-columns: minmax(0, 1fr); }
   .skills-grid { grid-template-columns: minmax(0, 1fr); }
   .skill-group.span-2 { grid-column: auto; }
   .gallery { grid-template-columns: minmax(0, 1fr); }
