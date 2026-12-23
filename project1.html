@@ -75,15 +75,15 @@
         <li><a href="#problem">The problem</a></li>
         <li><a href="#approach">Approach</a></li>
         <li><a href="#results">Results</a></li>
-        <li><a href="#limits">What I'd change</a></li>
+        <li><a href="#limits">What I fixed</a></li>
         <li><a href="#tools">Tools &amp; skills</a></li>
         <li><a href="#figures">Figures</a></li>
       </ol></aside>
       <article class="prose">
         <div class="callout">
-          <div class="reveal"><b>0.749</b><span>ROC-AUC for the best model, gradient boosting</span></div>
-          <div class="reveal"><b>61%</b><span>of defaults caught in the test data</span></div>
-          <div class="reveal"><b>7</b><span>features built from four extra tables</span></div>
+          <div class="reveal"><b>0.761</b><span>ROC-AUC for the best model, gradient boosting</span></div>
+          <div class="reveal"><b>75%</b><span>of defaults caught by flagging 40% of applicants</span></div>
+          <div class="reveal"><b>34%</b><span>of all defaults are in the riskiest 10% of applicants</span></div>
         </div>
         <section id="overview" class="reveal">
           <h2><span class="num">01</span>Overview</h2>
@@ -95,15 +95,17 @@
         </section>
         <section id="approach" class="reveal">
           <h2><span class="num">03</span>Approach</h2>
-          <ol class="steps"><li><strong>Clean</strong>Dropped columns that were mostly empty and imputed the remaining gaps.</li><li><strong>Build features</strong>Added debt-to-credit ratio, maximum card utilization, active credits, past applications, days since the last one, and two repayment measures.</li><li><strong>Balance</strong>Undersampled repaid loans, so that defaults made up about 45% of the modelling data.</li><li><strong>Select and tune</strong>Kept the most useful features, then tuned each model with cross-validation.</li></ol>
+          <ol class="steps"><li><strong>Clean</strong>Dropped 39 columns that were mostly empty, and replaced a placeholder that made 55,374 people look employed for 1,000 years.</li><li><strong>Build features</strong>Built nine features from four extra tables, including debt-to-credit ratio, highest card utilization and the share of instalments paid late.</li><li><strong>Split, then balance</strong>Held back validation and test data first, then balanced only the training data.</li><li><strong>Select and tune</strong>Kept the 30 most useful features, tuned three models with cross-validation, and set the cut-off on the validation data.</li></ol>
         </section>
         <section id="results" class="reveal">
           <h2><span class="num">04</span>Results</h2>
-          <div class="table-wrap"><table><thead><tr><th scope="col">Model</th><th scope="col">ROC-AUC</th><th scope="col">Defaults caught</th><th scope="col">Precision</th></tr></thead><tbody><tr><th scope="row">Gradient boosting</th><td>0.749</td><td>61%</td><td>67%</td></tr><tr><th scope="row">Random forest</th><td>0.743</td><td>63%</td><td>65%</td></tr><tr><th scope="row">Logistic regression</th><td>0.730</td><td>58%</td><td>66%</td></tr></tbody></table></div><p class="note">Measured on 11,116 held-out applications from the balanced data.</p>
+          <div class="table-wrap"><table><thead><tr><th scope="col">Model</th><th scope="col">ROC-AUC</th><th scope="col">Defaults caught</th><th scope="col">Precision</th></tr></thead><tbody><tr><th scope="row">Gradient boosting</th><td>0.761</td><td>75%</td><td>15%</td></tr><tr><th scope="row">Random forest</th><td>0.754</td><td>75%</td><td>15%</td></tr><tr><th scope="row">Logistic regression</th><td>0.746</td><td>75%</td><td>15%</td></tr></tbody></table></div><p class="note">Measured on 61,503 held-out applications at the real 8.1% default rate. Each cut-off was set to catch 75% of defaults.</p><p>Most people it flags would still have repaid, so it works better for deciding which applications to review than for rejecting anyone automatically.</p>
         </section>
         <section id="limits" class="reveal">
-          <h2><span class="num">05</span>What I'd change</h2>
-          <p>The test data was balanced along with the training data. ROC-AUC holds up well under that, but precision doesn't: at the real 8% default rate, it would be far lower than 67%. I'd now split first, balance only the training data, and set the cut-off from the cost of a missed default.</p>
+          <h2><span class="num">05</span>What I fixed</h2>
+          <p>My first version reported 67% precision, but the test data had been balanced along with the training data. At the real default rate it was closer to 18%, while catching 61% of defaults. The new cut-off catches 75%, which brings precision down to 15%.</p>
+          <p>Going back through the code, I also found a repayment total that was calculated wrongly and an applicant ID used as a model input. I corrected both and tested everything again on realistic data.</p>
+          <p>Age is still an input, and it's legally sensitive in lending. Removing it barely changes the score, so I'd leave it out of a real system.</p>
         </section>
         <section id="tools" class="reveal">
           <h2><span class="num">06</span>Tools &amp; skills</h2>
@@ -113,16 +115,16 @@
           <h2><span class="num">07</span>Figures</h2>
           <div class="gallery">
             <figure>
-              <button class="zoom" type="button" aria-label="Enlarge: Far more loans are repaid (0) than defaulted (1)"><img src="assets/img/hc-target.webp" width="1354" height="1020" alt="Far more loans are repaid (0) than defaulted (1)" loading="lazy"><span class="zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></button>
+              <button class="zoom" type="button" aria-label="Enlarge: Far more loans are repaid (0) than defaulted (1)"><img src="assets/img/hc-target.webp" width="721" height="528" alt="Far more loans are repaid (0) than defaulted (1)" loading="lazy"><span class="zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></button>
               <figcaption>Far more loans are repaid (0) than defaulted (1)</figcaption>
             </figure>
             <figure>
-              <button class="zoom" type="button" aria-label="Enlarge: Correlation heatmap for selected variables"><img src="assets/img/hc-correlation.webp" width="1392" height="1248" alt="Correlation heatmap for selected variables" loading="lazy"><span class="zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></button>
+              <button class="zoom" type="button" aria-label="Enlarge: Correlation heatmap for selected variables"><img src="assets/img/hc-correlation.webp" width="1129" height="1049" alt="Correlation heatmap for selected variables" loading="lazy"><span class="zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></button>
               <figcaption>Correlation heatmap for selected variables</figcaption>
             </figure>
             <figure class="wide">
-              <button class="zoom" type="button" aria-label="Enlarge: Distribution of building ages, peaking in recent construction"><img src="assets/img/hc-buildyears.webp" width="1396" height="622" alt="Distribution of building ages, peaking in recent construction" loading="lazy"><span class="zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></button>
-              <figcaption>Distribution of building ages, peaking in recent construction</figcaption>
+              <button class="zoom" type="button" aria-label="Enlarge: Actual default rate by predicted risk, from 1% in the lowest group to 28% in the highest"><img src="assets/img/hc-risk.webp" width="841" height="432" alt="Actual default rate by predicted risk, from 1% in the lowest group to 28% in the highest" loading="lazy"><span class="zoom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg></span></button>
+              <figcaption>Actual default rate by predicted risk, from 1% in the lowest group to 28% in the highest</figcaption>
             </figure>
           </div>
         </section>
